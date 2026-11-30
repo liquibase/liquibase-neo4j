@@ -45,7 +45,7 @@ jobs:
           cache: "maven"
 
       - name: Get the GPM token from vault
-        uses: liquibase/build-logic/.github/actions/setup-aws-vault@2003fece51886ec69cda3df1cb4520b3ceeb2e0c # main
+        uses: liquibase/build-logic/.github/actions/setup-aws-vault@dfbd0f0663d98e604b231663a934cf8e72b9c740 # main
         with:
           group: liquibot-github-pat
           role-arn: ${{ secrets.VAULT_GROUPED_LIQUIBOT_GITHUB_PAT_ROLE_ARN }}
