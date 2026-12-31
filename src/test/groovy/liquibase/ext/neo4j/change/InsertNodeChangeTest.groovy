@@ -28,7 +28,7 @@ class InsertNodeChangeTest extends Specification {
         expect:
         errors.hasErrors() == (error != null)
         if (error != null) {
-            errors.errorMessages == [error]
+            assert errors.errorMessages == [error]
         }
 
         where:
@@ -50,7 +50,7 @@ class InsertNodeChangeTest extends Specification {
         expect:
         errors.hasErrors() == (error != null)
         if (error != null) {
-            errors.errorMessages == [error]
+            assert errors.errorMessages == [error]
         }
 
         where:
